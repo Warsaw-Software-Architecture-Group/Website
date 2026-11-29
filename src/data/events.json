@@ -1527,12 +1527,12 @@
     "time": "18:00",
     "endTime": "21:00",
     "description": {
-      "pl": "Dołącz do dziesiątego spotkania Warsaw Software Architecture Group w biurze Jit Team! Agenda zostanie wkrótce ogłoszona.",
-      "en": "Join us for the tenth Warsaw Software Architecture Group meetup at the Jit Team office! Agenda to be announced soon."
+      "pl": "Dołącz do dziesiątego spotkania Warsaw Software Architecture Group w biurze Jit Team! Dwie prelekcje: skalowanie projektów IT od 10 do 100 osób oraz wprowadzanie zmian i AI w firmie bez oporu w zespole.",
+      "en": "Join us for the tenth Warsaw Software Architecture Group meetup at the Jit Team office! Two talks: scaling IT projects from 10 to 100 people, and introducing change and AI in a company without resistance from the team."
     },
     "longDescription": {
-      "pl": "Zapraszamy na dziesiąte spotkanie WSAG, ponownie goszczone w biurze Jit Team! Szczegóły dotyczące agendy i prelegentów zostaną ogłoszone wkrótce.\n\nTo świetna okazja, aby poznać innych architektów oprogramowania, dzielić się wiedzą i kontynuować budowanie naszej lokalnej społeczności architektury.",
-      "en": "Join us for the tenth WSAG meetup, once again hosted at the Jit Team office! Details about the agenda and speakers will be announced soon.\n\nThis is a great opportunity to meet fellow software architects, share knowledge, and continue building our local architecture community."
+      "pl": "Zapraszamy na dziesiąte, przedświąteczne spotkanie WSAG, ponownie goszczone w biurze Jit Team!\n\nPiotr Sidorczuk opowie o wyzwaniach, pułapkach i fuckupach związanych ze skalowaniem projektów IT oraz o tym, jak zmienić 10-osobowy projekt w 100-osobową machinę do wytwarzania oprogramowania i przy tym nie osiwieć. Anna Koprowicz-Boukoffa pokaże, w oparciu o neuronaukę, jak ogłaszać zmiany i budować bezpieczne psychologicznie środowisko, w którym zespół chętnie eksperymentuje z AI.\n\nTo świetna okazja, aby poznać innych architektów oprogramowania, dzielić się wiedzą i kontynuować budowanie naszej lokalnej społeczności architektury.",
+      "en": "Join us for the tenth, pre-Christmas WSAG meetup, once again hosted at the Jit Team office!\n\nPiotr Sidorczuk will talk about the challenges, pitfalls and failures of scaling IT projects, and how to turn a 10-person project into a 100-person software delivery machine without going grey. Anna Koprowicz-Boukoffa will show, drawing on neuroscience, how to announce change and build a psychologically safe environment where the team is eager to experiment with AI.\n\nThis is a great opportunity to meet fellow software architects, share knowledge, and continue building our local architecture community."
     },
     "location": {
       "name": "Jit Team",
@@ -1544,9 +1544,102 @@
       "parking": "Details to be announced",
       "accessibility": "Details to be announced"
     },
-    "speakers": [],
-    "presentations": [],
-    "agenda": [],
+    "speakers": [
+      {
+        "id": "piotr-sidorczuk",
+        "name": "Piotr Sidorczuk",
+        "role": "",
+        "company": "",
+        "bio": "",
+        "linkedin": "",
+        "photo": "/images/speakers/meetup-10/piotr.jpeg"
+      },
+      {
+        "id": "anna-koprowicz-boukoffa",
+        "name": "Anna Koprowicz-Boukoffa",
+        "role": "",
+        "company": "",
+        "bio": "",
+        "linkedin": "",
+        "photo": "/images/speakers/meetup-10/anna.jpg"
+      }
+    ],
+    "presentations": [
+      {
+        "id": "when-size-matters-scaling-it-projects",
+        "title": {
+          "pl": "Kiedy rozmiar ma znaczenie, czyli o skalowaniu projektów IT",
+          "en": "When Size Matters: Scaling IT Projects"
+        },
+        "description": {
+          "pl": "Zobaczymy, jakie wyzwania wiążą się ze skalowaniem projektów IT. Opowiem o pułapkach i fuckupach. Jak się przed nimi uchronić? Czego się spodziewać? Jak zmienić 10-osobowy projekt w 100-osobową machinę do wytwarzania oprogramowania i przy tym nie osiwieć? Prezentacja na bazie książek i osobistych doświadczeń w prowadzeniu takiej transformacji.",
+          "en": "We'll look at the challenges of scaling IT projects, including the pitfalls and failures along the way. How do you protect yourself from them? What should you expect? How do you turn a 10-person project into a 100-person software delivery machine without going grey? The talk is based on books and personal experience of leading such a transformation."
+        },
+        "speakerId": "piotr-sidorczuk",
+        "duration": 40,
+        "level": "intermediate",
+        "language": "pl",
+        "tags": [
+          "scaling",
+          "project management",
+          "organization",
+          "team topology"
+        ],
+        "resources": []
+      },
+      {
+        "id": "ai-in-the-company-change-without-resistance",
+        "title": {
+          "pl": "AI w firmie: zmiany i innowacja bez oporu w zespole, czyli jak ogłaszać zmiany i stworzyć miejsce sprzyjające innowacjom",
+          "en": "AI in the Company: Change and Innovation Without Resistance, or How to Announce Change and Create a Place Where Innovation Thrives"
+        },
+        "description": {
+          "pl": "Podzielę się wiedzą opartą na neuronauce: o naszym mózgu, naszych potrzebach społecznych i budowaniu środowiska bezpiecznego psychologicznie. Trochę teorii i dużo przykładów z życia. Chcę też zaangażować widownię, bo każdy z nas ma doświadczenia z komunikacją, która mogłaby być lepiej przygotowana. Zwłaszcza w obecnym szumie informacyjnym wokół AI: jak zachęcić pracowników do eksperymentów bez sztucznych haseł w stylu „zostań developerem 10x albo giń”.",
+          "en": "I'll share knowledge grounded in neuroscience: about our brain, our social needs and building a psychologically safe environment. A bit of theory and plenty of real-life examples. I also want to engage the audience, because everyone has experienced communication that could have been better prepared. Especially amid today's AI noise: how to encourage people to experiment without hollow slogans like \"become a 10x developer or perish\"."
+        },
+        "speakerId": "anna-koprowicz-boukoffa",
+        "duration": 40,
+        "level": "beginner",
+        "language": "pl",
+        "tags": [
+          "AI",
+          "change management",
+          "psychological safety",
+          "leadership"
+        ],
+        "resources": []
+      }
+    ],
+    "agenda": [
+      {
+        "time": "18:00",
+        "title": "Kiedy rozmiar ma znaczenie, czyli o skalowaniu projektów IT",
+        "speaker": "Piotr Sidorczuk",
+        "speakerIds": [
+          "piotr-sidorczuk"
+        ],
+        "presentationId": "when-size-matters-scaling-it-projects",
+        "description": "",
+        "type": "presentation"
+      },
+      {
+        "time": "18:50",
+        "title": "AI w firmie: zmiany i innowacja bez oporu w zespole, czyli jak ogłaszać zmiany i stworzyć miejsce sprzyjające innowacjom",
+        "speaker": "Anna Koprowicz-Boukoffa",
+        "speakerIds": [
+          "anna-koprowicz-boukoffa"
+        ],
+        "presentationId": "ai-in-the-company-change-without-resistance",
+        "description": "",
+        "type": "presentation"
+      },
+      {
+        "time": "19:40",
+        "title": "Closing & Networking",
+        "description": "Final Q&A and networking",
+        "type": "networking"
+      }
+    ],
     "maxAttendees": 75,
     "registeredAttendees": 0,
     "registrationUrl": "https://pragmaticmeet.com/en/events/wsag-10",
