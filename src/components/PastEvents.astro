@@ -1,5 +1,5 @@
 ---
-import { getPastEvents, generateEventUrl, getLocalizedText } from '../data/events';
+import { getPastAndCancelledEvents, generateEventUrl, getLocalizedText } from '../data/events';
 import { getTranslations } from '../i18n/translations';
 
 export interface Props {
@@ -10,14 +10,26 @@ const { lang = 'pl' } = Astro.props;
 const t = getTranslations(lang);
 const pl = lang === 'pl';
 
-const pastEvents = getPastEvents().reverse();
+const pastEvents = getPastAndCancelledEvents().reverse();
 
 const formatDate = (dateString: string) =>
   new Date(dateString).toLocaleDateString(pl ? 'pl-PL' : 'en-US', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 
 <div class="border-b border-line">
-  {pastEvents.map(event => (
+  {pastEvents.map(event => event.status === 'cancelled' ? (
+    <div class="grid grid-cols-[64px_1fr] md:grid-cols-[96px_190px_1fr_auto] gap-x-5 md:gap-x-8 gap-y-3 py-6 md:py-7 border-t border-line -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+      <div class="num-sm text-[48px] md:text-[64px] row-span-2 md:row-span-1 opacity-30" aria-label={`${t.events.meetup} ${event.meetupId}`}>{event.meetupId}</div>
+
+      <div class="md:pt-1.5">
+        <div class="label text-[13px] text-muted line-through">{formatDate(event.date)}</div>
+      </div>
+
+      <div class="md:pt-1.5 md:col-span-2">
+        <span class="tag !border-ink !text-ink">{pl ? 'spotkanie odwołane' : 'meetup cancelled'}</span>
+      </div>
+    </div>
+  ) : (
     <a
       href={generateEventUrl(event, lang)}
       class="group grid grid-cols-[64px_1fr] md:grid-cols-[96px_190px_1fr_auto] gap-x-5 md:gap-x-8 gap-y-3 py-6 md:py-7 border-t border-line hover:bg-paper transition-colors -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"

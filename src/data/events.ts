@@ -140,6 +140,10 @@ export function getPastEvents(): Event[] {
   return events.filter(event => event.status === 'completed');
 }
 
+export function getPastAndCancelledEvents(): Event[] {
+  return events.filter(event => event.status === 'completed' || event.status === 'cancelled');
+}
+
 export function getNextMeetupNumber(): number {
   return Math.max(...events.map(event => event.meetupId)) + 1;
 }
